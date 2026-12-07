@@ -322,3 +322,36 @@
     min-width: 32px;
   }
 }
+
+/* Account balances — manual, separate from daily spending by default */
+.budget-accounts{margin-bottom:18px}
+.budget-accounts-head{align-items:flex-start;gap:12px}
+.budget-accounts-head h2{margin-bottom:5px}
+.budget-accounts-head .tiny{margin:0;max-width:550px}
+.account-totals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:17px 0 15px}
+.account-total-box{border:1px solid #e1ebe6;border-radius:13px;padding:16px;background:#f8faf9;display:grid;gap:7px;min-width:0}
+.account-total-box>span{color:var(--muted);font-weight:650;font-size:12px}
+.account-total-box>strong{font-size:clamp(16px,2.25vw,25px);letter-spacing:-.03em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.account-total-box>small{color:var(--muted);font-size:11px}
+.account-list{border:1px solid #e1ebe6;border-radius:13px;overflow:hidden}
+.account-entry{display:grid;grid-template-columns:minmax(125px,1fr) auto;gap:9px 15px;align-items:center;padding:13px 14px}
+.account-entry+.account-entry{border-top:1px solid #e1ebe6}
+.account-description{display:flex;align-items:center;flex-wrap:wrap;gap:5px 8px;min-width:0}
+.account-description b{font-size:14px;overflow-wrap:anywhere}
+.account-description small{flex-basis:100%;font-size:11px;color:var(--muted)}
+.account-description .tag{font-size:10px}
+.account-amount{justify-self:end;font-weight:760;font-size:16px;font-variant-numeric:tabular-nums;text-align:right;overflow-wrap:anywhere}
+.account-actions{grid-column:1/-1;display:flex;justify-content:flex-end;align-items:center;gap:6px;flex-wrap:wrap}
+.account-notice{margin:14px 0 0;color:var(--muted);line-height:1.55}
+.account-empty{padding:22px 10px;text-align:center;border:1px dashed #dce8e3;border-radius:12px;margin-top:17px}
+.account-empty .muted{margin:0 auto 13px;max-width:500px}
+@media(max-width:550px){
+ .budget-accounts-head{align-items:start;flex-direction:column}
+ .budget-accounts-head>.btn{width:100%}
+ .account-totals{grid-template-columns:1fr;gap:8px}
+ .account-total-box{padding:12px 13px}
+ .account-entry{padding:11px 10px;gap:7px}
+ .account-amount{font-size:14px}
+ .account-actions{justify-content:flex-start}
+ .account-actions .btn{padding:7px 9px;font-size:11px;min-height:32px}
+}
