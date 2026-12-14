@@ -355,3 +355,10 @@
  .account-actions{justify-content:flex-start}
  .account-actions .btn{padding:7px 9px;font-size:11px;min-height:32px}
 }
+
+/* Checklist Notes: one-tap reset, available only in an opened checklist. */
+.note-checklist-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:5px}
+.note-checklist-tools .tiny{margin:0}
+.note-checklist-tools .btn{white-space:nowrap}
+.note-checklist-tools .btn:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:550px){.note-checklist-tools{gap:10px}.note-checklist-tools .btn{padding:9px 12px}}
