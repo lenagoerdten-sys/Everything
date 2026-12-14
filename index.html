@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#192b39">
+  <meta name="theme-color" content="#063c52">
   <meta name="description" content="Everything: your personal planner, lists, food and life in one private-by-default app.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=5.3.6-checklist-reset-v1">
+  <link rel="stylesheet" href="./styles.css?v=5.4.3-ocean-voice">
   <title>Everything — your life, your way</title>
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar" aria-label="Primary navigation">
-      <a href="#home" class="brand" aria-label="Everything home"><span class="brand-mark">e.</span><span><strong>everything</strong><small>your space, organized</small></span></a>
+      <a href="#home" class="brand" aria-label="Everything home"><span class="brand-mark">🌊</span><span><strong>everything</strong><small>find your current</small></span></a>
       <div class="nav-label">YOUR SPACE</div>
       <nav id="main-nav">
-        <a href="#home" data-route="home"><span class="nav-icon">⌂</span> Overview</a>
+        <a href="#home" data-route="home"><span class="nav-icon">⌂</span> Overview</a><a href="#focus" data-route="focus"><span class="nav-icon">◉</span> Dive In</a><a href="#inbox" data-route="inbox"><span class="nav-icon">✧</span> Brain dump</a><a href="#study" data-route="study"><span class="nav-icon">▣</span> Study Hub</a><a href="#calendar" data-route="calendar"><span class="nav-icon">▦</span> Calendar</a><a href="#divebreak" data-route="divebreak"><span class="nav-icon">🐠</span> Dive Break</a><a href="#thailand" data-route="thailand"><span class="nav-icon">☼</span> Thailand goal</a><a href="#glance" data-route="glance"><span class="nav-icon">◈</span> Daily overview</a>
         <a href="#todo" data-route="todo"><span class="nav-icon">✓</span> To Do</a>
         <a href="#budget" data-route="budget"><span class="nav-icon">◈</span> Budget</a>
         <a href="#events" data-route="events"><span class="nav-icon">▦</span> Events</a>
@@ -31,7 +31,7 @@
       <div class="sidebar-bottom"><a href="#settings" data-route="settings"><span class="nav-icon">⚙</span> Data & settings</a><p>Private data stays on this device until you export it.</p></div>
     </aside>
     <div class="main-wrap">
-      <header class="topbar"><a class="mobile-brand" href="#home"><span class="brand-mark small">e.</span><b>everything</b></a><div class="topbar-right"><a href="#search" class="pill-button top-search" aria-label="Search Everything">⌕ Search</a><span class="privacy-dot"></span><span class="desktop-only">Private on this device</span><button type="button" class="pill-button" id="backup-shortcut">Export backup</button></div></header>
+      <header class="topbar"><a class="mobile-brand" href="#home"><span class="brand-mark small">🌊</span><b>everything</b></a><div class="topbar-right"><a href="#search" class="pill-button top-search" aria-label="Search Everything">⌕ Search</a><span class="privacy-dot"></span><span class="desktop-only">Private on this device</span><button type="button" class="pill-button" id="backup-shortcut" aria-label="Export full Everything backup" title="Full backup — includes accounts, notes, tasks, meals and all other sections">Export backup</button></div></header>
       <main id="app" tabindex="-1" aria-live="polite"><div class="loading">Opening your space…</div></main>
       <footer class="page-footer">Made for your phone & laptop · Everything runs in your browser</footer>
     </div>
@@ -42,7 +42,7 @@
     <button type="button" data-action="new-task">✓ &nbsp; Add a task</button>
     <button type="button" data-action="quick-shopping-food">▤ &nbsp; Add Groceries</button>
     <button type="button" data-action="new-extra">▤ &nbsp; Add other item</button>
-    <button type="button" data-action="new-note">✎ &nbsp; Add note</button>
+    <button type="button" data-ocean-action="quick-inbox">✧ &nbsp; Brain dump</button><button type="button" data-action="new-note">✎ &nbsp; Add note</button>
     <button type="button" data-action="new-pantry">▣ &nbsp; Add food stock</button>
     <button type="button" data-action="open-barcode">▥ &nbsp; Scan barcode</button>
     <button type="button" data-action="water-250">＋ &nbsp; Add 250 ml water</button>
@@ -51,6 +51,6 @@
   <dialog id="edit-dialog"><form id="edit-form" method="dialog"><div id="dialog-content"></div></form></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <input id="json-import" type="file" hidden>
-  <script src="./app.js?v=5.3.6-checklist-reset-v1" defer></script>
+  <script src="./app.js?v=5.4.3-ocean-voice" defer></script>
 </body>
 </html>
